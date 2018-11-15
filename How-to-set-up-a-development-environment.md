@@ -25,4 +25,5 @@ You need to run two different processes to set up the development environment. T
 
 1. Clone [github.com/keydotcat/web](https://github.com/keydotcat/web) and `cd` into it
 2. Run `yarn install`
-3. Run `yarn dev`
+3. Run `yarn run dev:web`
+4. Head to [http://localhost:9080](http://localhost:9080) and hack away!
